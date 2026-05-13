@@ -1,0 +1,309 @@
+/* Reset básico para remover margens padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    background-color: black;
+}
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    z-index: 100;
+    background-color: black;
+    width: 100;
+}
+
+.main-header .menu .menu-list {
+    display: flex;
+    list-style: none;
+    margin: 6px;
+
+}
+.main-header .menu .menu-list li{
+    padding: 6px;
+
+}
+.main-header .menu .menu-list li a{
+    text-decoration: none;
+    color: #ffffff;
+} 
+
+.main-header .menu .menu-list li a:hover{
+    color: #69af00;
+    transition: 0.5s;
+}
+.search-container {
+    flex: 0 1 400px;
+    /* Faz a barra crescer até 400px */
+    margin: 0 20px;
+}
+
+#search {
+    width: 100%;
+    padding: 10px 20px;
+    border-radius: 500px;
+    /* Bordas bem arredondadas estilo Spotify */
+    border: none;
+    background-color: #ffffff;
+    color: white;
+    outline: none;
+    font-size: 0.9rem;
+}
+
+#search:focus {
+    border: 1px solid #ffffff;
+    /* Feedback visual ao clicar */
+}
+
+/* Perfil do Usuário (Direita) */
+.user-profile {
+    display: flex;
+    align-items: center;
+}
+
+.user-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.user-button img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    /* Foto redonda */
+    object-fit: cover;
+    border: 2px solid transparent;
+    transition: transform 0.2s;
+}
+
+.user-button img:hover {
+    transform: scale(1.1);
+    /* Leve aumento no hover */
+}
+.banner {
+    position: relative;
+    height: 600px;
+    overflow: hidden;
+    display:flex;
+    justify-content: space-around;
+    align-items: center; /* Texto na parte de baixo */
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.banner-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Faz a imagem cobrir o espaço sem distorcer */
+    z-index: 1;
+    filter: brightness(0.6); /* Escurece um pouco a imagem para o texto aparecer */
+}
+
+.banner-text {
+    position: relative;
+    z-index: 2; /* Garante que o texto fique na frente da imagem */
+    color: white;
+}
+
+
+
+#user_nameHome{
+color: white;
+font-size: 2rem;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+    padding: 8px;
+    gap: 8px;
+    background-color: #000;
+}
+
+/* Coluna da esquerda que segura o Menu e a Biblioteca */
+.sidebar {
+    display: flex;
+    flex-direction: column; /* Empilha um em cima do outro */
+    width: 300px;
+    gap: 8px;
+}
+
+.menu-lateral, .library {
+    background-color: #121212;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.menu-lateral {
+    height: auto; /* Ajusta ao tamanho do texto */
+}
+.menu-lateral a{
+    font-size: 1.2rem;
+    text-decoration: none;
+    align-items: center;
+    color: white;
+}
+
+
+.library {
+    flex: 1; /* Faz a biblioteca ocupar todo o resto do espaço abaixo do menu */
+    overflow-y: auto;
+}
+.library .playlist-title{
+    color: white;
+}
+
+/* Tela Principal (Direita) */
+main {
+    flex: 1;
+    background: linear-gradient(to bottom, #1e1e1e, #121212);
+    border-radius: 8px;
+    padding: 24px;
+    overflow-y: auto;
+}
+
+.playlist-item {
+    display: flex;
+    align-items: center; /* Centraliza imagem e texto verticalmente */
+    gap: 12px;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.playlist-item:hover {
+    background-color: #1a1a1a; /* Efeito de destaque ao passar o rato */
+}
+
+.playlist-item img {
+    width: 48px;  /* Tamanho pequeno como na imagem enviada */
+    height: 48px;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+.playlist-info {
+    display: flex;
+    flex-direction: column; /* Texto um em cima do outro */
+    gap: 4px;
+}
+
+.playlist-info #playlist_display {
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+/* Estilo para "Músicas curtidas" em verde como no print */
+.playlist-item:first-of-type .title {
+    color: #1db954; 
+}
+
+.playlist-info .subtitle {
+    color: #b3b3b3;
+    font-size: 0.8rem;
+}
+
+#user-name{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+    flex: 1;
+    background: linear-gradient(to bottom, #1f1f1f, #121212);
+    padding: 24px;
+    overflow-y: auto;
+}
+
+#user-name {
+    font-size: 2rem;
+    margin-bottom: 24px;
+    font-weight: 800;
+}
+
+/* Container do Grid */
+.playlist-grid {
+    display: grid;
+    /* Cria colunas automáticas que se ajustam ao tamanho da tela */
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 24px;
+}
+
+/* O Card Individual */
+.playlist-card {
+    background-color: #181818;
+    padding: 16px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+
+.playlist-card:hover {
+    background-color: #282828;
+}
+
+.card-image {
+    position: relative;
+    margin-bottom: 16px;
+}
+
+.card-image img {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+}
+
+/* Botão de Play que aparece no Hover */
+.play-button {
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    width: 48px;
+    height: 48px;
+    background-color: #1db954;
+    border-radius: 50%;
+    border: none;
+    color: black;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+.playlist-card:hover .play-button {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.card-text strong{
+    display: block;
+    color: #fff;
+    margin-bottom: 8px;
+    font-size: 1.2rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.card-text p {
+    color: #b3b3b3;
+    font-size: 0.85rem;
+    line-height: 1.4;
+}

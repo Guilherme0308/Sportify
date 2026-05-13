@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sportify</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <!-- Navegação Principal -->
+        <nav class="menu">
+            <ul class="menu-list">
+                <li><a href="#">Arquivos</a></li>
+                <li><a href="#">Editar</a></li>
+                <li><a href="#">Exibir</a></li>
+                <li><a href="#">Reprodução</a></li>
+                <li><a href="#">Ajuda</a></li>
+            </ul>
+        </nav>
+
+        <!-- Barra de Busca -->
+        <div class="search-container">
+            <input type="search" name="search" id="search" placeholder="Buscar músicas, artistas...">
+        </div>
+
+        <!-- Perfil do Usuário -->
+        <div class="user-profile">
+            <button class="user-button">
+                <img src="/img/user.jpg" alt="Foto de perfil do usuário">
+            </button>
+        </div>
+    </header>
+    <div class="banner" id="banner-home">
+        <!-- Elemento da imagem que será trocado pelo JS -->
+        <img id="banner-img" src="" alt="Capa da Playlist" class="banner-background">
+
+        <div class="banner-text">
+            <span class="badge">Playlist Recomendada</span>
+            <h1 id="playlist-title-main">Nome da Playlist</h1>
+            <p id="user-name">ouça agora</p>
+        </div>
+    </div>
+    <div class="container">
+        <!-- Coluna da Esquerda -->
+        <div class="sidebar">
+            <aside class="menu-lateral">
+                <ul>
+                    <li><a href="">🏠 Início</a></li>
+                    <li><a href="">🔍 Buscar</a></li>
+                </ul>
+            </aside>
+
+            <article class="library">
+                <p>Sua Biblioteca</p>
+                <!-- O container onde as playlists da lateral vão entrar -->
+                <div id="library-list-container"></div>
+
+            </article>
+        </div>
+
+        <!-- Coluna da Direita -->
+        <main>
+            <h1 id="user-name">Ouça agora, <span id="user-display-name"></span></h1>
+
+            <div class="playlist-grid" id="playlist-container">
+                <!-- O JavaScript vai preencher este espaço -->
+            </div>
+        </main>
+    </div>
+</body>
+<script src="/script.js"></script>
+
+</html>
